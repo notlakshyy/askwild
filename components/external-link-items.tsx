@@ -18,12 +18,12 @@ const externalLinks = [
   },
   {
     name: 'Issues',
-    href: 'https://github.com/BhagattJii/askwild/issues',
+    href: 'https://github.com/notlakshyy/askwild/issues',
     icon: <SiDiscord className="size-4" />
   },
   {
     name: 'GitHub',
-    href: 'https://github.com/BhagattJii/askwild',
+    href: 'https://github.com/notlakshyy/askwild',
     icon: <SiGithub className="size-4" />
   }
 ]

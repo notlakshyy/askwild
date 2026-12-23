@@ -148,7 +148,7 @@ export function AccountMenu({ user, trigger }: AccountMenuProps) {
           })}
 
           <a
-            href="https://github.com/BhagattJii/askwild/issues"
+            href="https://github.com/notlakshyy/askwild/issues"
             target="_blank"
             rel="noopener noreferrer"
             className="flex w-full items-center gap-2.5 rounded-lg px-2 py-2 text-sm transition-colors hover:bg-accent hover:text-accent-foreground"

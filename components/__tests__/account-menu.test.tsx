@@ -79,7 +79,7 @@ describe('AccountMenu', () => {
     ).not.toBeInTheDocument()
     expect(screen.getByRole('link', { name: /Help Center/ })).toHaveAttribute(
       'href',
-      'https://github.com/BhagattJii/askwild/issues'
+      'https://github.com/notlakshyy/askwild/issues'
     )
     expect(
       screen.getByRole('button', { name: /Delete account/ })

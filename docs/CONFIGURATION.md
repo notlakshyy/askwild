@@ -779,7 +779,7 @@ The update link is shown to administrators only: users with the `admin` role, us
 ## Deployment
 
 Pushes to `main` deploy automatically through the Vercel Git integration
-(GitHub App `vercel` → repository `BhagattJii/askwild`). If the integration
+(GitHub App `vercel` → repository `notlakshyy/askwild`). If the integration
 is ever disconnected, deployments must be run by hand with
 `vercel deploy --prod` from the repo root until it is reconnected —
 `vercel git connect` re-establishes the link.
